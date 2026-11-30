@@ -1,16 +1,17 @@
-// https://atcoder.jp/contests/abc102/tasks/abc102_a?lang=en
+// https://marisaoj.com/problem/314
 
 #include<stdio.h>
 
 int main(){
-    long int num;
+    int num;
 
-    scanf("%ld", &num);
+    scanf("%d", &num);
     
-    if(num%2 == 0){
-        printf("%ld\n", num);
-    }else{
-        printf("%ld\n", num*2);
+    for (int i = num; i > 1; i--)
+    {            
+        if(i%2 == 0){
+            printf("%d ", i);
+        } 
     }
 
     return 0;
