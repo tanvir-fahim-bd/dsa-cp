@@ -1,2 +1,2 @@
-ALPHA
-IS CAPITAL
+a
+A
