@@ -1,21 +1,33 @@
 // https://atcoder.jp/contests/abc326/tasks/abc326_a
 
 #include <stdio.h>
+#include <stdlib.h>
 
 int main()
 {
-    int x, y, mul;
+    int x, y, diff;
 
     scanf("%d %d", &x, &y);
 
-    if ((x > 9 || x < 1) || (y > 9 || y < 1))
+    diff = abs(x -y);
+
+    if (x>y)
     { 
-        printf("-1");
+        if (diff <= 3)
+        {
+            printf("Yes");
+        }else{
+            printf("No");
+        }        
     }
-    else
+    else if (x<y)
     { 
-        mul = x * y;
-        printf("%d", mul);
+        if (diff <= 2)
+        {
+            printf("Yes");
+        }else{
+            printf("No");
+        } 
     }
 
     return 0;
