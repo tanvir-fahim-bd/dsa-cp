@@ -1,19 +1,30 @@
 // https://atcoder.jp/contests/abc220/tasks/abc220_a
 
 #include <stdio.h>
-#include <stdlib.h> 
+#include <stdbool.h>
 
 int main()
 {
-    int n;
+    int a, b, c, res;
+    bool flag = false;
 
-    scanf("%d", &n);
+    scanf("%d %d %d", &a, &b, &c);
  
-    for (int i = 1; i <= 12; i++)
-    {
-        printf("%d * %d = %d\n", n, i, n*i);
+    for (int i = 1; i <= b; i++)
+    { 
+        res =  c * i;
+
+        if(res >= a && res <= b){
+            printf("%d", res);
+            flag = true;
+            break;
+        }
     }
-    
-    
+
+
+    if(!flag){
+        printf("-1");
+    }
+
     return 0;
 }
