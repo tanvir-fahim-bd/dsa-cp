@@ -4,19 +4,19 @@
 
 int main()
 {
-    int n, t, total = 0; 
+    int n, p1, p; 
 
-    scanf("%d", &t);
-
-    while(t--){
-        scanf("%d", &n);
-
-        if(n > 10){
-            total += n - 10;
-        }
+    scanf("%d", &n);    
+    scanf("%d", &p1);
+    
+    int highest = 0;
+    for (int i = 1; i < n; i++){
+        scanf("%d", &p);
+        if(p>highest) highest = p;
     }
 
-    printf("%d\n", total);
+    if(highest < p1) printf("0\n");
+    else printf("%d\n", highest - p1+1);    
 
     return 0;
 }

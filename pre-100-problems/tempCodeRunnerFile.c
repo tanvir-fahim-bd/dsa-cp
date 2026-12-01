@@ -1,3 +1,2 @@
-f);
-    // printf("%d ", monthDiff);
-    // printf("%d ", dayDiff);
+n", greater);
+        // printf("H: %d\n", highest);
