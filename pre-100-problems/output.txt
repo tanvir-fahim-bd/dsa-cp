@@ -1,5 +1,1 @@
-The maximum number : 83
-The minimum number : 1
-The number of prime numbers : 2
-The number of palindrome numbers : 3
-The number that has the maximum number of divisors : 14
+12

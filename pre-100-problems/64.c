@@ -45,19 +45,23 @@ int main()
         if (arr1[i] < min)
             min = arr1[i];
 
-        if (divMaxValue <= countDivisor(arr1[i]))
+        if (divMaxValue < countDivisor(arr1[i]) || (divMaxValue == countDivisor(arr1[i]) && (divMax < arr1[i])))
         {
             divMax = arr1[i];
             divMaxValue = countDivisor(divMax); 
         }
 
         int isPrime = 1;
-        for (int j = 2; j < n; j++)
-        {
-            if (arr1[i] % j == 0)
+        if(arr1[i]<=1){
+            isPrime = 0;
+        }else{
+            for (int j = 2; j < n; j++)
             {
-                isPrime = 0;
-                break;
+                if (arr1[i] % j == 0)
+                {
+                    isPrime = 0;
+                    break;
+                }
             }
         }
 
