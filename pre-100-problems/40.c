@@ -1,23 +1,37 @@
 // https://codeforces.com/group/MWSDmqGsZm/contest/219432/problem/M
 
 #include <stdio.h>
+#include <stdbool.h>
 
 int main()
 {
-    int n; 
-    scanf("%d", &n);    
-    
-    if(n == 2 || n == 3) printf("NO SOLUTION\n");
-    else{
-        for (int i = 2; i <= n; i+=2){ 
-            printf("%d ", i);
+    int a, b;
+    scanf("%d %d", &a, &b);
+    bool flag = false;
+
+    for (int i = a; i < b; i++)
+    {
+        int val = i;
+        bool found = true;
+        int rem = 0;
+
+        while(val>0){
+            rem = val%10;
+            if(rem != 4 && rem != 7){
+                found = false;
+            }
+            val = val/10;
         }
 
-        for (int i = 1; i <= n; i+=2){ 
+        if (found)
+        {
+            flag = true;
             printf("%d ", i);
         }
         
     }
-    
+
+    if (!flag) printf("-1");
+
     return 0;
 }
