@@ -9,7 +9,7 @@ int main()
     scanf("%d %d", &a, &b);
     bool flag = false;
 
-    for (int i = a; i < b; i++)
+    for (int i = a; i <= b; i++)
     {
         int val = i;
         bool found = true;
