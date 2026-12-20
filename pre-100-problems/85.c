@@ -19,7 +19,6 @@ int main()
         scanf("%c", &arr2[i]);
     }
     
-
     int diffTotal = 0;
     for (int i = 0; i < n; i++)
     {
@@ -27,8 +26,7 @@ int main()
         // printf("%d\n", diff);
         diffTotal += diff;
     }
-    
-    
+        
     printf("%d", diffTotal);
 
     return 0;
