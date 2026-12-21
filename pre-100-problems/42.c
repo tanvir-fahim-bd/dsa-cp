@@ -11,7 +11,7 @@ int main()
     // for (int i = 1; i <= n; i++){
     //     if(n % i == 0) total++;
     // }
-    // printf("%d\n", total);
+    printf("%d\n", total);
     
     for (int i = 1; i <= n; i++){
         //how many odd numbers with exactly eight positive divisors 

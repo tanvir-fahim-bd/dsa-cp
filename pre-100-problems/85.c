@@ -1,6 +1,7 @@
 // https://codeforces.com/problemset/problem/540/A
 
 #include <stdio.h> 
+#include <math.h> 
  
 int main()
 { 
@@ -22,7 +23,7 @@ int main()
     int diffTotal = 0;
     for (int i = 0; i < n; i++)
     {
-        int diff = arr2[i] - arr1[i];
+        int diff = abs(arr1[i] - arr2[i]);
         // printf("%d\n", diff);
         diffTotal += diff;
     }
