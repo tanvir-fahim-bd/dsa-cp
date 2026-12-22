@@ -24,7 +24,7 @@ int main()
     for (int i = 0; i < n; i++)
     {
         int diff = abs(arr1[i] - arr2[i]);
-        // printf("%d\n", diff);
+        printf("%d\n", diff);
         diffTotal += diff;
     }
         
